@@ -1,0 +1,13 @@
+Chronolapse Ambient Music — CC0 1.0 Universal (Public Domain)
+===============================================================
+
+All three era ambient tracks in this directory are released under the
+Creative Commons CC0 1.0 Universal Public Domain Dedication
+(https://creativecommons.org/publicdomain/zero/1.0/) with no attribution
+required. Source:
+
+- Maximiliano-Stradex-Ambient (CC0 public domain mirror:
+  github.com/lavenderdotpet/CC0-Public-Domain-Sounds)
+  - ambient_past.ogg    (from Theme_1.mp3, normalized 78s stereo Ogg loop)
+  - ambient_present.ogg (from Ambient_1.mp3, normalized 78s stereo Ogg loop)
+  - ambient_future.ogg  (from Ambient_2.mp3, normalized 78s stereo Ogg loop)

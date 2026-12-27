@@ -1,0 +1,25 @@
+Chronolapse Sound Effects — CC0 1.0 Universal (Public Domain)
+================================================================
+
+All .ogg sound effects bundled in this directory are released under the
+Creative Commons CC0 1.0 Universal Public Domain Dedication
+(https://creativecommons.org/publicdomain/zero/1.0/) with no attribution
+required. Sources:
+
+- Kenney Impact Sounds (kenney.nl)
+  footstep_concrete_*, footstep_wood_*, footstep_grass_*,
+  impactSoft_medium_*, impactGlass_light_*, impactGlass_heavy_*,
+  impactBell_heavy_*, impactMining_*, impactPlate_heavy_*
+
+- Kenney RPG Audio (kenney.nl)
+  cloth1, cloth2, doorOpen_1
+
+- Kenney Interface Sounds (kenney.nl)
+  glass_003, glass_004, drop_002, confirmation_002, confirmation_004
+
+- Kenney Digital Audio (kenney.nl)
+  phaseJump1, phaseJump2, phaserDown1, powerUp2, laser4, lowDown
+
+- 100-CC0-SFX & 40-CC0-water-splash-slime-sfx (CC0 public domain mirror:
+  github.com/lavenderdotpet/CC0-Public-Domain-Sounds)
+  bell_01, bell_02, bell_03, bubble_01, bubble_02, slime_03, slime_05

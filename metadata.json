@@ -1,0 +1,6 @@
+{
+  "name": "Chronolapse",
+  "description": "A stained-glass 2D temporal puzzle-platformer set in a collapsing museum fractured across Past, Present, and Future.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
